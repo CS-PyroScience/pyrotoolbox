@@ -1,3 +1,5 @@
+all: test build doku publish
+
 build:
 	python3 -m build
 
@@ -16,4 +18,3 @@ doku:
 publish_pypi:
 	python3 -m twine upload dist/*
 
-all: test build doku publish
